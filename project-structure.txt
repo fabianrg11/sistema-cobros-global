@@ -1,0 +1,72 @@
+sistema_creditos_cobros/
+│
+├── admin/                     # Panel de administración
+│   ├── index.php              # Dashboard principal
+│   ├── clientes/              # Gestión de clientes
+│   ├── creditos/              # Gestión de créditos
+│   ├── cobradores/            # Gestión de cobradores
+│   ├── reportes/              # Reportes y estadísticas
+│   └── configuracion/         # Configuración del sistema
+│
+├── app/                       # Núcleo de la aplicación
+│   ├── config/                # Configuraciones
+│   │   ├── config.php         # Configuración general
+│   │   ├── database.php       # Configuración de base de datos
+│   │   └── whatsapp.php       # Configuración de WhatsApp API
+│   │
+│   ├── controllers/           # Controladores
+│   │   ├── AuthController.php
+│   │   ├── ClienteController.php
+│   │   ├── CreditoController.php
+│   │   ├── PagoController.php
+│   │   ├── RutaController.php
+│   │   └── WhatsAppController.php
+│   │
+│   ├── models/                # Modelos
+│   │   ├── Usuario.php
+│   │   ├── Cliente.php
+│   │   ├── Credito.php
+│   │   ├── Pago.php
+│   │   ├── Ruta.php
+│   │   └── Alerta.php
+│   │
+│   ├── helpers/               # Funciones auxiliares
+│   │   ├── qr_helper.php      # Generación de códigos QR
+│   │   ├── pdf_helper.php     # Generación de PDFs
+│   │   └── date_helper.php    # Funciones de fecha y hora
+│   │
+│   └── libraries/             # Librerías externas o propias
+│       ├── QRGenerator.php    # Clase para generar QR
+│       └── WhatsAppAPI.php    # Integración con WhatsApp
+│
+├── assets/                    # Recursos estáticos
+│   ├── css/                   # Estilos CSS
+│   ├── js/                    # Scripts JavaScript
+│   ├── img/                   # Imágenes
+│   └── fonts/                 # Fuentes
+│
+├── mobile/                    # Aplicación móvil (PWA)
+│   ├── index.php              # Página principal
+│   ├── qr-scanner.php         # Escáner de QR
+│   ├── cobros.php             # Lista de cobros
+│   ├── offline.php            # Funcionalidad offline
+│   └── manifest.json          # Manifest para PWA
+│
+├── api/                       # API REST para la app móvil
+│   ├── index.php              # Punto de entrada a la API
+│   ├── auth.php               # Autenticación
+│   ├── clientes.php           # Endpoints de clientes
+│   ├── cobros.php             # Endpoints de cobros
+│   └── sync.php               # Sincronización datos offline
+│
+├── vendor/                    # Dependencias (Composer)
+│
+├── uploads/                   # Archivos subidos
+│   ├── qr/                    # Códigos QR generados
+│   └── comprobantes/          # Comprobantes generados
+│
+├── index.php                  # Punto de entrada principal
+├── login.php                  # Página de inicio de sesión
+├── .htaccess                  # Configuración servidor Apache
+├── composer.json              # Configuración de dependencias
+└── README.md                  # Documentación
