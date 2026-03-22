@@ -147,6 +147,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         <div class="text-center mt-3 text-muted small">
             <p>&copy; 2023 Sistema de Gestión de Créditos y Cobros</p>
+            <p>
+                <a href="https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqblRyZ0ROOUFfTUtXeEk3dVgwdWg3dXhYZl9SUXxBQ3Jtc0trM09rZURBcUplTUl5RklmZDBOMDZKY1c5eHdKUTllY3p2T3pDekxwQzNtUG95c3oyblg3NVBHX2ozQ1lkVUVnTklVVS1jT3N5MzJjSnk4YTlrckpneTVSaERQUGg4bXNOQjZvZFZZTnZMS0FFd3NLYw&q=https%3A%2F%2Fgithub.com%2Fzubair-trabzada%2Fai-marketing-claude&v=q6Ywzr3Hk10" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                    <i class="fab fa-youtube me-1"></i> Ver Tutorial en YouTube
+                </a>
+            </p>
         </div>
     </div>
     
