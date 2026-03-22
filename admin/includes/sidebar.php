@@ -18,6 +18,19 @@ $ruta_actual = basename($_SERVER['PHP_SELF']);
             <div class="small text-muted">Panel de Administración</div>
         </div>
         
+        <!-- Barra de búsqueda rápida -->
+        <div class="px-3 mb-3">
+            <form action="busqueda.php" method="GET">
+                <div class="input-group input-group-sm">
+                    <input type="text" class="form-control" name="q" placeholder="Buscar..." aria-label="Buscar" id="sidebar-search">
+                    <button class="btn btn-primary" type="submit">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </form>
+            <small class="text-muted">Ctrl+K para buscar</small>
+        </div>
+
         <ul class="nav flex-column">
             <li class="nav-item">
                 <a class="nav-link <?php echo ($ruta_actual == 'index.php') ? 'active' : ''; ?>" href="index.php">
@@ -67,6 +80,13 @@ $ruta_actual = basename($_SERVER['PHP_SELF']);
                     Reportes
                 </a>
             </li>
+
+            <li class="nav-item">
+                <a class="nav-link <?php echo ($ruta_actual == 'busqueda.php') ? 'active' : ''; ?>" href="busqueda.php">
+                    <i class="fas fa-search me-2"></i>
+                    Buscador Marketing
+                </a>
+            </li>
         </ul>
         
         <h6 class="sidebar-heading d-flex justify-content-between align-items-center px-3 mt-4 mb-1 text-muted">
@@ -109,5 +129,17 @@ $ruta_actual = basename($_SERVER['PHP_SELF']);
             </div>
         </div>
     </div>
+    <script>
+        document.addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+                e.preventDefault();
+                var searchInput = document.getElementById('sidebar-search');
+                if (searchInput) {
+                    searchInput.focus();
+                    searchInput.select();
+                }
+            }
+        });
+    </script>
 </div>
 </nav>
